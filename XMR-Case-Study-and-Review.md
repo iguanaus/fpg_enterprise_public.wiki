@@ -32,7 +32,7 @@ Description of test: This is looking at buying on aggregate versus on a single e
 
 ## 2 Purchasing with trader (via human) versus with FPG Market-Making tools:
 
-### 2. Buying 50k$ of XMR:
+### 2. Selling 50k$ of XMR:
 
 >                               Naive : 0.56% slippage
 >                                 FPG : -.15%`** slippage (actually made money versus normal price)
@@ -40,7 +40,7 @@ Description of test: This is looking at buying on aggregate versus on a single e
  
 ***
 
-Description of test: This is looking at buying at a single time, versus over time using FPG on a single exchange. This allows an apple-to-apple comparison of how much time impacts the buying and selling. This shows that gains are made by splitting these transactions up. Note that this is scaled up 10* versus real data, to give larger numbers. The raw data was .056% slippage, -.015% slippage, for a net gain of .074% slippage. Test ran on 10/26 6:28:07am.
+Description of test: This is looking at selling at a single time, versus over time using FPG on a single exchange. This allows an apple-to-apple comparison of how much time impacts the buying and selling. This shows that gains are made by splitting these transactions up. Note that this is scaled up 10* versus real data, to give larger numbers. The raw data was .056% slippage, -.015% slippage, for a net gain of .074% slippage. Test ran on 10/26 6:28:07am.
 
 `** Note that this is likely due to statistical fluctuations, and the more appropriate number is about 0. 
 
