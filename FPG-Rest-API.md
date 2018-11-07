@@ -1,9 +1,4 @@
-# New Folder RestAPI
-
-For this update we need to make a new folder, put a flask app in it for these 4 methods. For the first pass this should just print out the statements, then as the second pass we should integrate it. 
-
-On the backend, we will run the python file (simple_client_reader.py online.txt) that will store the values to memcache, then most of the server here will just be returning it. The exception to this is order execution, where I will save the trade data into memsql then call it a day. The more advanced version will keep a thread posted and keep sending signals until it decays. 
-
+# RestAPI
 
 ## Goals:
 
@@ -13,6 +8,14 @@ On the backend, we will run the python file (simple_client_reader.py online.txt)
 - Give endpoint for trade execution (take in currency, and set of orders), 
 
 Each one of these should also have an authentication token. For this I will have both a public key and a secret key. 
+
+## ToAdd:
+
+- Give endpoint to find balance (both in USD and BTC)
+- Give endpoint to verify trade went through 
+- Give endpoint to get BTC and USD deposit information
+
+
 
 ## Methods:
 
