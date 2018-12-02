@@ -1,4 +1,8 @@
-Rest API endpoints for Floating Point Systems. This contains both data feed plug ins and execution side. 
+REST API endpoints for Floating Point Systems. This contains both data feed plug ins and execution.
+###Notes: 
+
+Methods in the documentation do not enforce a type for the parameters and return statements.
+All methods expect and return JSON objects
 
 # Summary:
 
