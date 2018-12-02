@@ -15,6 +15,7 @@ Private Feeds (non-execution)
 Private Feeds (execution)
 - **Register Deposit Address** - Fetches address to deposit to
 - **Execute Trade** - Executes the given trade.
+- **Cancel All Trades** - Cancels all trades.
 
 Each one of these has an authentication token. Each takes in both a public and private key (to be assigned). 
 
@@ -178,7 +179,21 @@ Returns: ` {'status':"Success"
 #### Function
 This method takes in the trade data from the fetch_orders_and_price method above and executes the transactions based on it. 
 #### Example
-Call: `{'trade_info':____} `
+Call: `{'trade_info':____,"public_key":"test_pub_key","private_key":"test_pri_key"} `
+
+Returns: ` {'status':'confirmed','timestamp':'15203900493}`
+
+### .../cancel_all_trades
+#### Parameters:
+- verification string
+- public key (Public key)
+- private key (private key)
+#### Returns:
+- dictionary of {'status':___,'timestamp':____} (Returns the status, either 'success', or 'failed'.) Time in UNIX.
+#### Function
+This cancels all trades, and stops liquidating on all accounts. This will fix all balances and won't trade anymore. Verification string must equal "GONUCLEAR"
+#### Example
+Call: `{'verification': 'GONUCLEAR',"public_key":"test_pub_key","private_key":"test_pri_key"}`
 
 Returns: ` {'status':'confirmed','timestamp':'15203900493}`
 
