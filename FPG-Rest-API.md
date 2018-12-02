@@ -87,14 +87,14 @@ Returns:  ` {'asks':[[40,50],[30,60],[29,402]],'bids':[[28,1],[24,302],[20,103]]
 
 ### .../fetch_balance
 #### Parameters:
-- currency_pairs (Currencies to be used)
-- user_id (ID of the user to be fetched)
+- currency_pairs (Currencies to be used) OPT
+- user_id (ID of the user to be fetched) OPT
 - public_key (Public Key)
 - private_key (Private key)
 #### Returns
 - dictionary of {'coin':___}. This returns a dictionary of the coin : volume.
 #### Function
-This method returns the balance across the accounts for a given user. Note this checks that the keys have access to the user. 
+This method returns the balance across the accounts for a given user. If currency pairs are not given, it returns all of the balances. If user_id is not given, the public key/private key pair is used to identify the account instead. It also checks that the keys have access to the user. 
 #### Example
 Call: ` {"user_id":A,"currency_pairs":"['BTC','USD']","public_key":"test_pub_key","private_key":"test_pri_key"} `
 Returns: ` {
