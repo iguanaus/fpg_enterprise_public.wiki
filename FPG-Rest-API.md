@@ -10,9 +10,10 @@ Public Feeds
 Private Feeds (non-execution)
 - **Fetch Balance** - Fetches current outstanding balance
 - **Fetch Points** - Fetches current points per user
-- **Fetch Active Orders** - Fetches the status of current orders
+- **Fetch Open Batches** - Fetches the status of current liquidation batches
 - **Fetch Deposit Address** - Fetches address to deposit to
 Private Feeds (execution)
+- **Register Deposit Address** - Fetches address to deposit to
 - **Execute Trade** - Executes the given trade.
 
 Each one of these has an authentication token. Each takes in both a public and private key (to be assigned). 
