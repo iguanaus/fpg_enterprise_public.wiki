@@ -4,14 +4,19 @@ Rest API endpoints for Floating Point Systems. This contains both data feed plug
 
 ## Summary:
 
-Data Collection
-- **Fetch L2 Order Book** - Fetches the L2 order book for a particular currency pair.
-- **Fetch Price** - Fetches the prices (just top of book) for particular currency pairs.
+Public Feeds
 - **Fetch Orders and Price** - Fetches both calculated prices (based on side/volume) and what orders should be done.
+- **Fetch Price** - Fetches the prices (just top of book) for particular currency pairs.
+- **Fetch L2 Order Book** - Fetches the L2 order book for a particular currency pair.
+Private Feeds (non-execution)
 - **Fetch Balance** - Fetches current outstanding balance
+- **Fetch Points** - Fetches current points per user
+- **Fetch Active Orders** - Fetches the status of current orders
+- **Fetch Deposit Address** - Fetches address to deposit to
+Private Feeds (execution)
 - **Execute Trade** - Executes the given trade.
 
-Each one of these should also have an authentication token. Each takes in both a public and private key (to be assigned). 
+Each one of these has an authentication token. Each takes in both a public and private key (to be assigned). 
 
 ## Methods:
 ### .../test 
